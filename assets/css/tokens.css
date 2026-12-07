@@ -1,0 +1,88 @@
+/* =============================================================
+   ATOM: Color Tokens (plus type, spacing, shape and motion tokens)
+   -------------------------------------------------------------
+   "Pangasinan Sunset" design system. Forest green from the
+   Hundred Islands, terracotta from Bolinao's stone church, cream
+   from the beach sand. Components never use raw hex values: they
+   use the semantic aliases below. Every text/background pair used
+   meets WCAG 2.1 AA (4.5:1 text, 3:1 large text and UI parts).
+   ============================================================= */
+:root {
+  /* Palette */
+  --forest-900: #142a1d;     /* header, hero, footer backgrounds */
+  --forest-700: #1f3d2b;     /* primary actions, links */
+  --forest-500: #3d6b4f;     /* hover tint, borders on dark */
+  --forest-100: #e6efe8;     /* tinted surfaces, selected chips */
+  --terracotta-700: #a3461f; /* eyebrow labels, accents on light */
+  --terracotta-500: #e8743b; /* sun accent, decorative only */
+  --gold-400: #e9b949;       /* focus halo, accents on dark */
+  --cream-50: #fbf8f2;       /* page background */
+  --cream-100: #f4ecdd;      /* cards and panels */
+  --ink-900: #1c1917;        /* body text */
+  --ink-600: #57534e;        /* secondary text, field borders */
+  --ink-300: #c9c0b3;        /* dividers (decorative) */
+  --white: #ffffff;
+
+  /* Semantic aliases */
+  --color-bg: var(--cream-50);
+  --color-surface: var(--white);
+  --color-surface-alt: var(--cream-100);
+  --color-tint: var(--forest-100);
+  --color-text: var(--ink-900);
+  --color-text-muted: var(--ink-600);
+  --color-text-on-dark: var(--cream-50);
+  --color-primary: var(--forest-700);
+  --color-primary-hover: var(--forest-900);
+  --color-on-primary: var(--white);
+  --color-accent: var(--terracotta-700);
+  --color-accent-on-dark: var(--gold-400);
+  --color-divider: var(--ink-300);
+  --color-field-border: var(--ink-600);
+  --color-focus: var(--forest-900);
+  --color-focus-halo: var(--gold-400);
+
+  /* Category colours (text on their tint) */
+  --cat-natural-bg: #e3f0e5;  --cat-natural-fg: #1f5a33;
+  --cat-historical-bg: #f7e6dc; --cat-historical-fg: #8f3c19;
+  --cat-religious-bg: #ece7f4;  --cat-religious-fg: #4d3a78;
+
+  /* Typography: system fonts only (zero download on mobile data) */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-display: Georgia, 'Times New Roman', serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.125rem, 1.05rem + 0.35vw, 1.3rem);
+  --text-xl: clamp(1.3rem, 1.1rem + 0.8vw, 1.75rem);
+  --text-2xl: clamp(1.65rem, 1.3rem + 1.6vw, 2.5rem);
+  --text-3xl: clamp(2.1rem, 1.5rem + 2.9vw, 3.6rem);
+  --leading-tight: 1.1;
+  --leading-snug: 1.3;
+  --leading-normal: 1.65;
+
+  /* Spacing (4px base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 5rem;
+
+  /* Shape and depth */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --shadow-1: 0 1px 2px rgb(20 42 29 / 0.06), 0 6px 16px rgb(20 42 29 / 0.08);
+  --shadow-2: 0 4px 10px rgb(20 42 29 / 0.12), 0 18px 40px rgb(20 42 29 / 0.16);
+
+  --container-max: 76rem;
+  --tap-target: 44px; /* WCAG 2.5.5 recommended minimum */
+  --duration: 200ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --duration: 0ms; }
+}

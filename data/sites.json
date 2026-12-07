@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "hundred-islands",
+    "name": "Hundred Islands National Park",
+    "town": "Alaminos City",
+    "category": "Natural",
+    "summary": "Island-hop across a scatter of mushroom-shaped limestone islets in Lingayen Gulf.",
+    "description": [
+      "Off the coast of Alaminos City, more than a hundred small limestone islands rise from the calm water of Lingayen Gulf. Many are undercut by the waves into mushroom shapes, and the total you can count changes with the tide.",
+      "Tour boats leave from Lucap Wharf. Governor's Island has a viewing deck over the park, while Quezon and Children's Islands are the usual stops for swimming and snorkeling."
+    ],
+    "image": "/images/hundred-islands.svg",
+    "imageAlt": "Illustration of green limestone islets on layered blue waves under an orange sun",
+    "bestTime": "Dry season, early morning",
+    "gettingThere": "Boat tours from Lucap Wharf, Alaminos City"
+  },
+  {
+    "slug": "cape-bolinao-lighthouse",
+    "name": "Cape Bolinao Lighthouse",
+    "town": "Bolinao",
+    "category": "Historical",
+    "summary": "An American-era lighthouse on Punta Piedra Point, still guiding ships around Pangasinan's western tip.",
+    "description": [
+      "Built in the early 1900s during the American period, the lighthouse stands on a hill at Punta Piedra Point and is one of the tallest in the Philippines.",
+      "The grounds look out over the West Philippine Sea, which makes this one of the best sunset spots in western Pangasinan."
+    ],
+    "image": "/images/cape-bolinao-lighthouse.svg",
+    "imageAlt": "Illustration of a white and red lighthouse on a green headland at sunset",
+    "bestTime": "Late afternoon, for the sunset",
+    "gettingThere": "Short drive from Bolinao town proper"
+  },
+  {
+    "slug": "balungao-hot-spring",
+    "name": "Balungao Hot Spring",
+    "town": "Balungao",
+    "category": "Natural",
+    "summary": "Steaming spring-fed pools at the foot of Mount Balungao in eastern Pangasinan.",
+    "description": [
+      "At the base of Mount Balungao, natural hot spring water fills a series of pools, each a different temperature.",
+      "Beyond the pools, the resort area has hiking trails and outdoor activities, so it works well as a day trip from Urdaneta City."
+    ],
+    "image": "/images/balungao-hot-spring.svg",
+    "imageAlt": "Illustration of two steaming blue pools below green mountain ridges",
+    "bestTime": "Weekdays, to avoid the crowds",
+    "gettingThere": "Eastern Pangasinan, about an hour from Urdaneta City"
+  },
+  {
+    "slug": "provincial-capitol",
+    "name": "Pangasinan Provincial Capitol",
+    "town": "Lingayen",
+    "category": "Historical",
+    "summary": "A neoclassical seat of government, completed in 1918, facing Lingayen Gulf.",
+    "description": [
+      "Construction of the Capitol began in 1917 and was completed in December 1918 in the American neoclassical style. It is still the seat of the provincial government.",
+      "The building was badly damaged during World War II and later restored. Its wide lawns and the beach beside it fill up with walkers in the late afternoon."
+    ],
+    "image": "/images/provincial-capitol.svg",
+    "imageAlt": "Illustration of a white neoclassical building with tall columns and a triangular roof",
+    "bestTime": "Late afternoon, on the Capitol Grounds",
+    "gettingThere": "Capitol Grounds, Lingayen town center"
+  },
+  {
+    "slug": "bolinao-church",
+    "name": "St. James the Great Parish Church",
+    "town": "Bolinao",
+    "category": "Religious",
+    "summary": "A Spanish colonial stone church in Bolinao, established in 1608.",
+    "description": [
+      "Bolinao Church was established in 1608 and is among the oldest churches in Pangasinan.",
+      "Earthquakes, fires and typhoons have hit it over four centuries, yet most of its original material is still standing."
+    ],
+    "image": "/images/bolinao-church.svg",
+    "imageAlt": "Illustration of a brown stone church facade with an arched door at sunset",
+    "bestTime": "Outside mass times",
+    "gettingThere": "Bolinao town proper, beside the plaza"
+  },
+  {
+    "slug": "tondaligan-beach",
+    "name": "Tondaligan Blue Beach",
+    "town": "Dagupan City",
+    "category": "Natural",
+    "summary": "Dagupan's long public beach, where General MacArthur landed in January 1945.",
+    "description": [
+      "Also called Bonuan Blue Beach, this long stretch of shore in Dagupan City is where General Douglas MacArthur and the American liberation forces landed on January 9, 1945.",
+      "The city's Tondaligan Park runs along the beach, with a boardwalk, a children's park and courts for beach volleyball and basketball. It is a favourite place to watch the sun set over Lingayen Gulf."
+    ],
+    "image": "/images/tondaligan-beach.svg",
+    "imageAlt": "Illustration of a sandy beach with umbrellas and a bench facing a sunset over the sea",
+    "bestTime": "Sunset",
+    "gettingThere": "Bonuan, about 15 minutes from downtown Dagupan"
+  },
+  {
+    "slug": "manaoag-basilica",
+    "name": "Minor Basilica of Our Lady of Manaoag",
+    "town": "Manaoag",
+    "category": "Religious",
+    "summary": "A national pilgrimage church, home of the image of Our Lady of the Rosary of Manaoag.",
+    "description": [
+      "Pilgrims from all over the Philippines come to the basilica, with the biggest crowds on weekends and during Holy Week.",
+      "Visitors pray before the centuries-old image of Our Lady of the Rosary, light candles, and tour the church museum."
+    ],
+    "image": "/images/manaoag-basilica.svg",
+    "imageAlt": "Illustration of a white church with a tall bell tower and a red roof",
+    "bestTime": "Weekday mornings",
+    "gettingThere": "Manaoag town proper, near Urdaneta City"
+  }
+]
